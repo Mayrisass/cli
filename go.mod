@@ -234,3 +234,5 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20250603155806-513f23925822 // indirect
 	k8s.io/klog/v2 v2.130.1 // indirect
 )
+
+replace golang.org/x/crypto v0.40.0 => patch.socket.dev/gopatch/e1ef590c-8745-4c85-a368-74fa732a2828 v0.40.0-socketpatch.1

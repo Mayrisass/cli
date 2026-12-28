@@ -92,3 +92,5 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20250519155744-55703ea1f237 // indirect
 	gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7 // indirect
 )
+
+replace golang.org/x/crypto v0.38.0 => patch.socket.dev/gopatch/29226f48-66e7-4c67-beec-f742223fe5d7 v0.38.0-socketpatch.1
